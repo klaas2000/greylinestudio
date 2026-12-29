@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Affordable, professional, mobile-friendly websites for small businesses in Johannesburg and Sandton. Websites starting from R750.">
+  <meta name="theme-color" content="#252525">
+  <title>Greyline Web Studio | Affordable Websites from R750</title>
+  <style>
+    :root {
+      --dark: #252525;
+      --darker: #171717;
+      --black: #111111;
+      --white: #ffffff;
+      --light: #f1f1f1;
+      --mid: #dedede;
+      --grey: #777777;
+      --border: #d5d5d5;
+      --max-width: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: auto; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--black);
+      background: var(--white);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    img, iframe { max-width: 100%; }
+    .container { width: min(var(--max-width), calc(100% - 40px)); margin: 0 auto; }
+    .section { padding: 78px 0; }
+    .section-light { background: var(--light); }
+    .section-dark { background: var(--dark); color: var(--white); }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--grey);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .section-dark .eyebrow { color: #bdbdbd; }
+    h1, h2, h3 { line-height: 1.15; margin: 0 0 18px; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -.04em; max-width: 850px; }
+    h2 { font-size: clamp(2rem, 4vw, 3.1rem); letter-spacing: -.03em; }
+    h3 { font-size: 1.25rem; }
+    p { margin: 0 0 18px; }
+    .section-intro { max-width: 680px; color: #555; margin-bottom: 36px; }
+    .section-dark .section-intro { color: #d0d0d0; }
+
+    .site-header { background: var(--white); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+    .nav-wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: -.03em; text-decoration: none; font-size: 1.15rem; }
+    .brand span { color: #777; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+    .nav-links a { text-decoration: none; font-size: .92rem; font-weight: 600; }
+    .nav-links a:hover, .footer-links a:hover { text-decoration: underline; }
+
+    .hero { padding: 92px 0 86px; background: var(--dark); color: var(--white); }
+    .hero .eyebrow { color: #bdbdbd; }
+    .hero-copy { max-width: 760px; color: #d1d1d1; font-size: 1.15rem; }
+    .price-line { margin: 24px 0 28px; font-size: 1.35rem; font-weight: 700; }
+    .price-line strong { font-size: 2rem; color: var(--white); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 22px; }
+    .button {
+      display: inline-flex; justify-content: center; align-items: center;
+      padding: 13px 21px; min-height: 48px; border: 2px solid var(--black);
+      border-radius: 4px; text-decoration: none; font-weight: 700; cursor: pointer;
+      background: var(--black); color: var(--white); font: inherit; font-weight: 700;
+    }
+    .button:hover { background: #444; border-color: #444; }
+    .button-light { background: var(--white); color: var(--black); border-color: var(--white); }
+    .button-light:hover { background: #e5e5e5; border-color: #e5e5e5; }
+    .button-outline { background: transparent; border-color: #bdbdbd; color: var(--white); }
+    .button-outline:hover { background: #444; }
+    .small-note { font-size: .85rem; color: #bdbdbd; }
+
+    .features, .cards, .contact-grid { display: grid; gap: 20px; }
+    .features { grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
+    .feature { border-top: 1px solid #555; padding-top: 16px; color: #d0d0d0; }
+    .feature strong { display: block; color: var(--white); margin-bottom: 5px; }
+    .cards { grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--white); padding: 26px; border: 1px solid var(--border); border-radius: 5px; }
+    .card p { color: #555; }
+    .card-tag { display: inline-block; background: #e8e8e8; padding: 4px 9px; font-size: .75rem; font-weight: 700; margin-bottom: 14px; }
+    .mockup { height: 145px; background: #2b2b2b; color: white; padding: 17px; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 22px; border: 1px solid #444; }
+    .mockup-bar { height: 7px; background: #aaa; width: 42%; }
+    .mockup-title { font-size: 1.1rem; font-weight: 800; max-width: 75%; }
+    .mockup-button { height: 12px; width: 65px; background: white; }
+    .mockup-light { background: #e7e7e7; color: #111; }
+    .mockup-light .mockup-bar { background: #555; }
+    .mockup-light .mockup-button { background: #222; }
+    .pricing { display: flex; flex-direction: column; }
+    .price { font-size: 2.2rem; font-weight: 800; margin: 6px 0 12px; }
+    .pricing ul { padding-left: 20px; margin: 0 0 24px; color: #555; }
+    .pricing .button { margin-top: auto; align-self: flex-start; }
+    .about-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: start; }
+    .about-panel { background: #e2e2e2; padding: 32px; border-left: 5px solid #252525; }
+    .about-panel p:last-child { margin-bottom: 0; }
+    .contact-grid { grid-template-columns: .9fr 1.1fr; align-items: start; }
+    .contact-actions { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; margin: 22px 0; }
+    .contact-form { background: white; color: var(--black); padding: 26px; border-radius: 5px; }
+    .contact-form label { display: block; font-weight: 700; font-size: .9rem; margin: 0 0 6px; }
+    .contact-form input, .contact-form textarea, .contact-form select {
+      width: 100%; padding: 12px; margin: 0 0 16px; border: 1px solid #bbb;
+      border-radius: 3px; font: inherit; background: white;
+    }
+    .contact-form textarea { min-height: 120px; resize: vertical; }
+    .form-note { font-size: .82rem; color: #666; margin-top: 12px; }
+    .map-frame { width: 100%; height: 310px; border: 0; border-radius: 5px; display: block; margin-top: 22px; }
+    .map-caption { color: #bdbdbd; font-size: .85rem; margin-top: 9px; }
+    .site-footer { background: var(--darker); color: #d1d1d1; padding: 34px 0; }
+    .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .footer-links a { color: white; text-decoration: none; font-size: .9rem; }
+    .legal { border-top: 1px solid #444; margin-top: 24px; padding-top: 18px; font-size: .8rem; color: #999; }
+    .legal a { color: #bbb; }
+    .mobile-cta { display: none; }
+
+    @media (max-width: 800px) {
+      .nav-wrap { padding: 16px 0; align-items: flex-start; flex-direction: column; }
+      .nav-links { gap: 12px 18px; }
+      .section { padding: 58px 0; }
+      .hero { padding: 68px 0; }
+      .cards, .features { grid-template-columns: 1fr 1fr; }
+      .about-layout, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 540px) {
+      .container { width: min(var(--max-width), calc(100% - 28px)); }
+      .nav-links { gap: 10px 14px; }
+      .nav-links a { font-size: .82rem; }
+      .cards, .features { grid-template-columns: 1fr; }
+      .hero-actions .button { width: 100%; }
+      .card { padding: 22px; }
+      .footer-top { align-items: flex-start; flex-direction: column; }
+      .mobile-cta { display: flex; position: fixed; z-index: 10; bottom: 0; left: 0; right: 0; gap: 8px; padding: 9px; background: #252525; border-top: 1px solid #444; }
+      .mobile-cta .button { flex: 1; min-height: 42px; padding: 9px; font-size: .85rem; }
+      body { padding-bottom: 62px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace the demo phone number and WhatsApp number in the links below with your own. -->
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">GREYLINE <span>WEB STUDIO</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Affordable web design · Johannesburg & Sandton</p>
+        <h1>Your business deserves to be online.</h1>
+        <p class="hero-copy">Simple, professional websites that help customers find your business, understand what you offer and get in touch. Built to look good on phones, tablets and desktops.</p>
+        <p class="price-line">Get started from <strong>R750</strong></p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#contact">Get Your Business Online&nbsp; →</a>
+          <a class="button button-outline" href="#portfolio">See Website Examples</a>
+        </div>
+        <p class="small-note">Affordable one-page websites for small businesses, sole proprietors and local services.</p>
+        <div class="features">
+          <div class="feature"><strong>Mobile-friendly</strong>Easy to use on any screen size.</div>
+          <div class="feature"><strong>Contact-ready</strong>Call, WhatsApp and enquiry options.</div>
+          <div class="feature"><strong>Local visibility</strong>Map integration to help customers find you.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="portfolio">
+      <div class="container">
+        <p class="eyebrow">Portfolio / website concepts</p>
+        <h2>Simple websites. Real business goals.</h2>
+        <p class="section-intro">A website does not need to be complicated or expensive to do its job. These are example project concepts that show the kinds of sites I can create. Replace them with screenshots and links to completed client projects as your portfolio grows.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="mockup"><div class="mockup-bar"></div><div class="mockup-title">Local plumbing<br>services</div><div class="mockup-button"></div></div>
+            <span class="card-tag">LOCAL SERVICES</span>
+            <h3>Service business landing page</h3>
+            <p>A clear service list, service-area information, direct call button and enquiry form to turn visitors into leads.</p>
+          </article>
+          <article class="card">
+            <div class="mockup mockup-light"><div class="mockup-bar"></div><div class="mockup-title">Beauty & wellness<br>studio</div><div class="mockup-button"></div></div>
+            <span class="card-tag">APPOINTMENTS & ENQUIRIES</span>
+            <h3>Small business showcase</h3>
+            <p>Professional images, service details, WhatsApp enquiries and a simple contact route for potential customers.</p>
+          </article>
+          <article class="card">
+            <div class="mockup"><div class="mockup-bar"></div><div class="mockup-title">Your business.<br>Online.</div><div class="mockup-button"></div></div>
+            <span class="card-tag">ONE-PAGE WEBSITE</span>
+            <h3>Affordable business starter site</h3>
+            <p>A compact website with your business introduction, offerings, contact details, map and a form—all in one place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Get online without the big-agency price.</h2>
+        <p class="section-intro">Straightforward website packages for businesses that need a professional online presence without unnecessary extras.</p>
+        <div class="cards">
+          <article class="card pricing">
+            <span class="card-tag">STARTER WEBSITE</span>
+            <h3>Business One-Pager</h3>
+            <div class="price">From R750</div>
+            <p>A clean, responsive single-page site to introduce your business and make it easy to contact you.</p>
+            <ul>
+              <li>Responsive layout</li>
+              <li>Business intro and services</li>
+              <li>Call and WhatsApp buttons</li>
+              <li>Contact section</li>
+            </ul>
+            <a class="button" href="#contact">Ask about Starter</a>
+          </article>
+          <article class="card pricing">
+            <span class="card-tag">LEAD GENERATION</span>
+            <h3>Enquiry Website</h3>
+            <div class="price">Custom quote</div>
+            <p>Designed to help visitors take action and become potential customers.</p>
+            <ul>
+              <li>Everything in Starter</li>
+              <li>Enquiry form integration</li>
+              <li>Google Maps embed</li>
+              <li>Contact-focused page sections</li>
+            </ul>
+            <a class="button" href="#contact">Request a Quote</a>
+          </article>
+          <article class="card pricing">
+            <span class="card-tag">SITE IMPROVEMENTS</span>
+            <h3>Update & Add-ons</h3>
+            <div class="price">Custom quote</div>
+            <p>Need a map, a contact funnel or a refresh to an existing small website?</p>
+            <ul>
+              <li>Map and location additions</li>
+              <li>WhatsApp / call contact links</li>
+              <li>Forms and enquiry funnels</li>
+              <li>Content and layout updates</li>
+            </ul>
+            <a class="button" href="#contact">Tell Me What You Need</a>
+          </article>
+        </div>
+        <p class="form-note">R750 is a starting price for a basic website. Final cost depends on content, features, domain, hosting and any third-party services required. Confirm scope and ongoing costs before work begins.</p>
+      </div>
+    </section>
+
+    <section class="section section-light" id="about">
+      <div class="container about-layout">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Personal service. Practical websites.</h2>
+        </div>
+        <div>
+          <p>I’m an independent web designer helping small businesses and sole proprietors get a professional presence online without making the process confusing or expensive.</p>
+          <p>Working directly with one person means you can discuss your business, your customers and your goals without getting lost in agency layers. I focus on clear layouts, useful contact options and websites that work well on mobile devices.</p>
+          <div class="about-panel">
+            <h3>What makes the approach different?</h3>
+            <p>Affordable solutions, direct communication, practical features and a website built around what your customers need to do next—call, message, enquire or find your location.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s get your business online.</h2>
+          <p class="section-intro">Tell me what your business does and what you need your website to achieve. I’ll get back to you to discuss the next steps.</p>
+          <div class="contact-actions">
+            <!-- Replace +27123456789 with your real phone number in international format. -->
+            <a class="button button-light" href="tel:+27123456789">Call Me</a>
+            <!-- Replace 27123456789 with your WhatsApp number, digits only, including country code. -->
+            <a class="button button-outline" href="https://wa.me/27123456789?text=Hi%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <h3>Johannesburg & Sandton</h3>
+          <p>Serving Johannesburg and the greater Gauteng area. The map below shows the general Johannesburg area, not a public office address.</p>
+          <iframe class="map-frame" title="Map of Johannesburg, Gauteng" loading="lazy" src="https://maps.google.com/maps?q=Johannesburg%2C%20Gauteng%2C%20South%20Africa&t=&z=10&ie=UTF8&iwloc=&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="map-caption">General service area: Johannesburg and greater Gauteng, South Africa.</p>
+        </div>
+
+        <div class="contact-form">
+          <h3>Request a website quote</h3>
+          <p>Share a few details and let me know what you have in mind.</p>
+          <!-- Connect this form to your Google Form or form service before publishing.
+               Google Forms does not accept ordinary HTML submissions directly.
+               Replace the action below with your own form endpoint if you want direct submission. -->
+          <form id="enquiryForm" action="#" method="get">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Name and surname">
+
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" autocomplete="organization" placeholder="Your business">
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your contact number">
+
+            <label for="service">What do you need?</label>
+            <select id="service" name="service">
+              <option value="Starter website">Starter website from R750</option>
+              <option value="Enquiry website">Website with enquiry form</option>
+              <option value="Website add-ons">Map, contact funnel or website update</option>
+              <option value="Other">Something else</option>
+            </select>
+
+            <label for="message">Tell me about your business</label>
+            <textarea id="message" name="message" required placeholder="What does your business do, and what should your website help you achieve?"></textarea>
+
+            <button class="button" type="submit">Send Enquiry</button>
+            <p class="form-note">This demo form currently opens an email draft. For Google Forms submission, replace it with your Google Form link or embed the published Google Form here.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#home" style="color:white">GREYLINE <span>WEB STUDIO</span></a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="legal">
+        <p>Affordable website design for small businesses in Johannesburg and the greater Gauteng area.</p>
+        <p>Privacy Policy · Terms & Conditions · Copyright <span id="year"></span> Greyline Web Studio. All rights reserved.</p>
+        <p>Privacy and terms links should be connected to your published legal pages before launch. Business name is a placeholder brand and can be changed.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" aria-label="Quick contact">
+    <a class="button button-light" href="tel:+27123456789">Call</a>
+    <a class="button button-outline" href="https://wa.me/27123456789?text=Hi%2C%20I%27m%20interested%20in%20a%20website" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script>
+    // Small enhancement only; no animations or motion effects.
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Demo form: prepares an email draft. Replace this with a Google Forms embed
+    // or a form endpoint for real online submissions.
+    const enquiryForm = document.getElementById("enquiryForm");
+    enquiryForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const data = new FormData(enquiryForm);
+      const subject = encodeURIComponent("Website enquiry - " + (data.get("business") || data.get("name")));
+      const body = encodeURIComponent(
+        "Name: " + data.get("name") + "\n" +
+        "Business: " + data.get("business") + "\n" +
+        "Email: " + data.get("email") + "\n" +
+        "Phone: " + data.get("phone") + "\n" +
+        "Service: " + data.get("service") + "\n\n" +
+        "Message:\n" + data.get("message")
+      );
+      // Replace this email address with your business email before publishing.
+      window.location.href = "mailto:hello@example.com?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+</html>
